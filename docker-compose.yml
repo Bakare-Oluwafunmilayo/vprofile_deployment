@@ -1,0 +1,50 @@
+version: '3.8'
+
+services:
+  db01:
+    image: hennyturn/vprofiledb:V1
+    container_name: db01
+    environment:
+      MYSQL_ROOT_PASSWORD: admin123
+      MYSQL_DATABASE: accounts
+    ports:
+      - "3306:3306"
+
+  mc01:
+    image: memcached
+    container_name: mc01
+    ports:
+      - "11211:11211"
+
+  rmq01:
+    image: rabbitmq
+    container_name: rmq01
+    ports:
+      - "5672:5672"
+      - "15672:15672"  # Management UI
+
+  vproapp:
+    image: hennyturn/vprofileapp:V1
+    container_name: vproapp
+    depends_on:
+      - db01
+      - mc01
+      - rmq01
+    environment:
+      DB_HOST: db01
+      DB_PORT: 3306
+      DB_NAME: accounts
+      DB_USER: root
+      DB_PASSWORD: admin123
+      MEMCACHED_HOST: mc01
+      RABBITMQ_HOST: rmq01
+    ports:
+      - "8080:8080"
+
+  vproweb:
+    image: hennyturn/vprofileweb:V1
+    container_name: vproweb
+    depends_on:
+      - vproapp
+    ports:
+      - "80:80"
