@@ -1,0 +1,121 @@
+[33mbc51bc3[m[33m ([m[1;36mHEAD -> [m[1;32mfunmi[m[33m)[m Initial commit with Docker setup and vprofile project
+[33mf65b59e[m[33m ([m[1;31morigin/vp-rem[m[33m, [m[1;31morigin/HEAD[m[33m)[m Jacoco version upgrade
+[33m6d9bb74[m tomcat files
+[33m50e1614[m[33m ([m[1;31morigin/euphoria[m[33m)[m Commented application.properties file deployment section
+[33md226355[m removed vproapp
+[33mcf5c473[m testing git poll from jenkins
+[33mc87ab54[m changed rmq details in application.properties file
+[33m37831f3[m Updated app file
+[33mb5610ce[m updated tomcat svc filename
+[33m62ae78a[m Merge branch 'vp-rem' of https://github.com/devopshydclub/vprofile-repo into vp-rem
+[33m9eb847d[m updated ansible template names
+[33m9e071fc[m updated artifact version
+[33m24214f6[m Testing new Jenkinsfile
+[33m8eee031[m Updated jenkisnfile with nexus and sonar jobs
+[33mcf1a527[m test git polling
+[33m6322f2f[m Revert "fixed jenkinsfile job names"
+[33mc931fcd[m Testing git polling
+[33ma6743bf[m fixed jenkinsfile job names
+[33m18bd909[m fixed jenkinsfile
+[33mc103922[m testing git polling log
+[33mbadb1f6[m Updated Version
+[33m9d24b44[m Version 4.0 updated
+[33m4c8db86[m <csrf disabled="true"/>
+[33m491ce0d[m Updated with nexus creds vars
+[33mbbee545[m Versioned with v4
+[33m81d5df5[m test commit
+[33m8f666e3[m Update tags deploy
+[33m2807adb[m update tomcat start scripts
+[33mc005105[m systax error fixed in systemd file
+[33m753036a[m update ubuntu 18
+[33mdec07a2[m artifact destination download dir changed
+[33m02075eb[m artifact destination download dir changed
+[33m935fb6e[m remote_src:yes
+[33m5c3af72[m removed variables from application.j2 template
+[33m3109567[m changeg tomcat8 to tomcat svc name
+[33m9c0e349[m become=yes
+[33m9715b0c[m fixed playbook syntax error
+[33m91dcc6b[m updated tomcat url
+[33mb81463b[m updated tomcat url
+[33m65ed5df[m Updated ansible templates
+[33m3da244c[m Updated playbook
+[33mbfbebc1[m Updated Ansible Playbook
+[33mfa60703[m artifact path changed
+[33m07609fb[m changed artifact name
+[33m9ce7514[m changed version 3
+[33m0f67180[m Jenkinsfile copy artifact included for staging job
+[33mf97662b[m Jenkinsfile copy artifact included
+[33mb895762[m Jenkinsfile
+[33md25db79[m Updated Jenkinsfile
+[33m923d0b5[m Changed to V2
+[33m5b5aea9[m disabled firewall
+[33m31a8f3a[m Included backup
+[33m895a435[m changed title
+[33md326e3c[m Check condition before copy
+[33m4d6d044[m Changed task name
+[33me037019[m cp -r updated
+[33m09f6b20[m Checked syntax
+[33md99479c[m co
+[33m8d08b00[m update
+[33m944e545[m syn error
+[33mb73fd6a[m Corrected Syntax Error
+[33m9133e00[m Update repo name as variable
+[33m40c530b[m Added tomcat deploy playbook for Ubuntu
+[33m8a5151a[m Jenkinsfile
+[33m90c10d3[m updating dump file
+[33m9fb7f29[m removing old dump file
+[33m219523c[m Changes for spelling connections
+[33mb423dcd[m removing rabbit mq validations
+[33md63a869[m removing error from plugin sectiion
+[33m1e2033b[m updating pom for plugin
+[33m142b00e[m elasticsearch basic Integration
+[33m4f44238[m changing mysqldump file
+[33m0950619[m Merge branch 'vp-memcached-rabbitmq' of https://github.com/wkhanvisualpathit/VProfile into vp-memcached-rabbitmq
+[33mdf7b65e[m Some UI changes is added
+[33m51fd1dd[m remove the target directory
+[33m350655f[m modifiying controller for test failure
+[33m90d850f[m modification to conf
+[33m139832b[m pom modification for jacoco-cover plugin
+[33m0132cb8[m rabbitmq integration with vprofile
+[33m8aa5db5[m change for artefact version
+[33mad26e65[m change for artefact version
+[33m02ff6c2[m updated pom.xml for change of version
+[33m781b7c2[m Updated README.md file for dump mention
+[33m1a116c7[m Merge branch 'master' of https://github.com/wkhanvisualpathit/VProfile
+[33ma5ef338[m removing db.sql dump file
+[33mfd1099e[m adding DB dump
+[33m8aa189c[m updated vprofile.yml file for version change
+[33m17572c0[m adding ansible playbook in vprofile-project
+[33m17f57b7[m removing db.sql dump file
+[33m62e2988[m Merge branch 'vp-ansible' of https://github.com/wkhanvisualpathit/VProfile into vp-ansible
+[33m5f45b41[m adding DB dump
+[33m2eae1a7[m updated vprofile.yml file for version change
+[33m6c4904d[m adding ansible playbook in vprofile-project
+[33m8847690[m[33m ([m[1;31morigin/VP-TEST[m[33m)[m Junit Test Cases for Models
+[33mff63a82[m Junit Test Cases for Models
+[33mba0cdf1[m Junit and Mock Test Cases
+[33m365103d[m[33m ([m[1;31morigin/SCA-VP[m[33m)[m Improving checkstyel warnings for model
+[33mc5e1105[m Improving checkstyel warnings for model
+[33mf9d50d3[m Improving checkstyel warnings for model
+[33m12f73e6[m Improving checkstyel warnings for model
+[33mbd60a53[m Improving checkstyel warnings for model
+[33mc15210b[m Improving checkstyel warnings for model
+[33m768f437[m Improving checkstyel warnings for model
+[33m87f0f10[m Improving checkstyel warnings for model
+[33m3aa9611[m Improving checkstyel warnings for model
+[33mf78cd55[m Improving checkstyel warnings for model
+[33m1b829d9[m Improving models with checkstyle
+[33mcf20469[m Improving the checkstyle test warnings
+[33mbee98d1[m steps for DB install and database creation modification
+[33m750c5da[m steps for DB install and database creation
+[33m5b181f8[m removing target directory for code clearance
+[33me4b206b[m added jacocover
+[33ma094051[m modified pom.xml
+[33m7b26cf2[m New Updated code with servlet dependency
+[33mea2616d[m updating servelet  maven repository for test
+[33m1553aa0[m added servelet  maven repository for test
+[33ma5dffbe[m added servelet  maven repository for test
+[33m41a0df8[m Some UI changes
+[33m94e31f7[m artifact name change VProfile1.0
+[33m936663c[m artifact name change
+[33m2d32135[m First commit with basic-Functionality git status
